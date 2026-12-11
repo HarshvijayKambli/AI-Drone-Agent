@@ -1,0 +1,86 @@
+[
+  {
+    "frame_id": "FRM-001",
+    "timestamp": "2026-12-10T00:01:00",
+    "zone": "main gate",
+    "latitude": 19.0761,
+    "longitude": 72.8778,
+    "altitude_m": 18.0,
+    "battery_pct": 96.0,
+    "frame_description": "Person loitering near the main gate looking toward the perimeter fence.",
+    "detected_objects": ["person"],
+    "activity": "loitering"
+  },
+  {
+    "frame_id": "FRM-002",
+    "timestamp": "2026-12-10T00:04:00",
+    "zone": "main gate",
+    "latitude": 19.0761,
+    "longitude": 72.8778,
+    "altitude_m": 18.5,
+    "battery_pct": 95.0,
+    "frame_description": "Same person still loitering near main gate without entry badge.",
+    "detected_objects": ["person"],
+    "activity": "loitering"
+  },
+  {
+    "frame_id": "FRM-003",
+    "timestamp": "2026-12-10T08:15:00",
+    "zone": "north perimeter",
+    "latitude": 19.0765,
+    "longitude": 72.8775,
+    "altitude_m": 25.0,
+    "battery_pct": 89.0,
+    "frame_description": "Clear perimeter along north wall; maintenance worker walking along pathway.",
+    "detected_objects": ["person"],
+    "activity": "routine patrol"
+  },
+  {
+    "frame_id": "FRM-004",
+    "timestamp": "2026-12-10T12:00:00",
+    "zone": "garage",
+    "latitude": 19.0758,
+    "longitude": 72.8781,
+    "altitude_m": 20.0,
+    "battery_pct": 81.0,
+    "frame_description": "Blue Ford F150 spotted at garage pulling into loading bay.",
+    "detected_objects": ["blue ford f150", "truck"],
+    "activity": "vehicle entry"
+  },
+  {
+    "frame_id": "FRM-005",
+    "timestamp": "2026-12-10T15:30:00",
+    "zone": "east yard",
+    "latitude": 19.0760,
+    "longitude": 72.8785,
+    "altitude_m": 22.0,
+    "battery_pct": 74.0,
+    "frame_description": "Delivery van parked near east yard storage shed; two staff unloading boxes.",
+    "detected_objects": ["vehicle", "person", "package"],
+    "activity": "unloading"
+  },
+  {
+    "frame_id": "FRM-006",
+    "timestamp": "2026-12-10T17:45:00",
+    "zone": "garage",
+    "latitude": 19.0758,
+    "longitude": 72.8781,
+    "altitude_m": 20.5,
+    "battery_pct": 67.0,
+    "frame_description": "Blue Ford F150 entered garage again for second visit today.",
+    "detected_objects": ["blue ford f150", "truck"],
+    "activity": "vehicle entry"
+  },
+  {
+    "frame_id": "FRM-007",
+    "timestamp": "2026-12-10T23:40:00",
+    "zone": "south dock",
+    "latitude": 19.0755,
+    "longitude": 72.8779,
+    "altitude_m": 16.0,
+    "battery_pct": 58.0,
+    "frame_description": "Unattended package left near south dock entrance late at night.",
+    "detected_objects": ["package"],
+    "activity": "unattended item"
+  }
+]
